@@ -1,0 +1,6 @@
+export function formatTime(totalSeconds: number): string {
+  const seconds = Math.max(0, Math.ceil(totalSeconds));
+  return [Math.floor(seconds / 60), seconds % 60]
+    .map((value) => String(value).padStart(2, '0'))
+    .join(':');
+}

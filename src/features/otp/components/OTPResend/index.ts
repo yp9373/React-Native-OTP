@@ -1,0 +1,1 @@
+export { OTPResend } from './OTPResend';
