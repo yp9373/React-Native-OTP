@@ -9,6 +9,7 @@ An OTP verification app built with React Native CLI and TypeScript for Android a
 - Resend code with a 60-second cooldown
 - Loading, success, and error states
 - Keyboard-aware layout and safe area support
+- Shared Poppins typography on Android and iOS
 - Reusable UI components and custom hooks
 - Automated tests using Jest and React Native Testing Library
 
@@ -86,6 +87,8 @@ This app uses a local demo service. It does not send real email or SMS messages.
 
 ```text
 ├── App.tsx
+├── assets/
+│   └── fonts/
 ├── android/
 ├── ios/
 ├── __tests__/
@@ -138,3 +141,44 @@ npm run lint
 The `.gitignore` excludes dependencies, generated builds, local environment files, signing credentials, logs, and caches.
 
 Commit source files and dependency lockfiles so installations remain reproducible.
+
+## Typography
+
+Android and iOS use the same bundled **Poppins** font files. Fonts load locally and do not require a network connection or an additional runtime dependency.
+
+| Style | Font | Size | Line height |
+| --- | --- | --- | --- |
+| Heading | Poppins Bold | 32 | 42 |
+| Body | Poppins Regular | 18 | 27 |
+| Button label | Poppins SemiBold | 18 | 26 |
+| Helper text | Poppins Regular | 14 | 21 |
+| OTP digit | Poppins SemiBold | 27 | 36 |
+
+Sizes and line heights use React Native logical units. Accessibility font scaling remains enabled, so text can grow with the device's text-size settings. Android's extra font padding is disabled to improve alignment across platforms.
+
+### Font Files and Configuration
+
+- `assets/fonts/`: Poppins Regular, SemiBold, and Bold font files.
+- `src/theme/typography.ts`: shared font families, sizes, and line heights.
+- `android/app/build.gradle`: includes the shared assets directory in the Android app.
+- `ios/OTPVerification/Info.plist`: registers the fonts under `UIAppFonts`.
+- `ios/OTPVerification.xcodeproj/project.pbxproj`: includes the fonts in the iOS app resources.
+- `assets/fonts/OFL.txt`: font license supplied with the Google Fonts distribution.
+
+Use the shared `Typography` component for visible text. Select the bundled weight through its font family instead of applying platform-specific system fonts or synthesized font weights.
+
+### Rebuild After Font Changes
+
+Adding or replacing native font assets requires rebuilding the app; Metro hot reload alone does not install fonts.
+
+For Android:
+
+```bash
+npm run android
+```
+
+For iOS, choose an available simulator, for example:
+
+```bash
+npm run ios -- --simulator "iPhone 15"
+```

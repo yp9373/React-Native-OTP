@@ -9,6 +9,7 @@ export const colors = {
   loadingSurface: '#F2F2F2',
   border: '#767676',
   disabled: '#767676',
+  disabledText: '#A3A3A3',
   error: '#952C2C',
   errorBackground: '#FDEEEE',
 } as const;

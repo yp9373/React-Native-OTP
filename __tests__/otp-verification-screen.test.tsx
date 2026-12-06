@@ -31,6 +31,7 @@ test('shows the timer, verification progress, retry feedback and success', async
   expect(screen.getByText('Didn’t receive the code?')).toBeOnTheScreen();
   expect(screen.queryByText(/Resend in/)).toBeNull();
   expect(screen.getByRole('button', { name: 'Resend' })).not.toBeDisabled();
+  expect(screen.queryByText(/Resend \(/)).toBeNull();
   expect(screen.getByRole('button', { name: 'Verify' })).toBeDisabled();
 
   fireEvent.changeText(screen.getByTestId('otp-input'), '1111');
@@ -59,6 +60,7 @@ test('dismisses a successful resend confirmation while the cooldown continues', 
     </SafeAreaProvider>,
   );
 
+  expect(screen.getByRole('button', { name: 'Resend' })).not.toBeDisabled();
   fireEvent.changeText(screen.getByTestId('otp-input'), '12');
   fireEvent.press(screen.getByRole('button', { name: 'Resend' }));
   expect(screen.getByRole('button', { name: 'Resend' })).toBeDisabled();
@@ -71,18 +73,23 @@ test('dismisses a successful resend confirmation while the cooldown continues', 
   expect(screen.queryByRole('progressbar', { name: 'Sending code' })).toBeNull();
   expect(screen.getByRole('alert')).toHaveTextContent('A new code has been requested.');
   expect(screen.getByTestId('otp-input')).toHaveDisplayValue('');
-  expect(screen.getByText('Resend in 01:00')).toBeOnTheScreen();
+  expect(screen.queryByText(/Resend in/)).toBeNull();
+  expect(screen.getByRole('button', { name: 'Resend (60s)' })).toBeDisabled();
+  expect(screen.getByText('Resend (60s)')).toHaveStyle({ color: colors.disabledText });
+  expect(screen.getByText('Please check your inbox for verification code.')).toBeOnTheScreen();
 
   act(() => jest.advanceTimersByTime(3999));
   expect(screen.getByRole('alert')).toBeOnTheScreen();
 
   act(() => jest.advanceTimersByTime(1));
   expect(screen.queryByRole('alert')).toBeNull();
-  expect(screen.getByText('Resend in 00:56')).toBeOnTheScreen();
-  expect(screen.getByRole('button', { name: 'Resend' })).toBeDisabled();
+  expect(screen.getByRole('button', { name: 'Resend (56s)' })).toBeDisabled();
+  expect(screen.getByText('Resend (56s)')).toHaveStyle({ color: colors.disabledText });
 
   act(() => jest.advanceTimersByTime(56000));
   expect(screen.getByRole('button', { name: 'Resend' })).not.toBeDisabled();
+  expect(screen.getByText('Resend')).toHaveStyle({ color: colors.primary });
+  expect(screen.queryByText('Please check your inbox for verification code.')).toBeNull();
 });
 
 test('visually enables Verify with four digits and disables it after a deletion', () => {

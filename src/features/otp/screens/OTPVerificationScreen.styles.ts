@@ -1,6 +1,7 @@
 import { StyleSheet } from 'react-native';
 import { colors } from '../../../theme/colors';
 import { spacing } from '../../../theme/spacing';
+import { fonts } from '../../../theme/typography';
 
 export const styles = StyleSheet.create({
   safe: { flex: 1, backgroundColor: colors.background },
@@ -19,7 +20,7 @@ export const styles = StyleSheet.create({
     gap: spacing.xxl,
   },
   heading: { gap: spacing.lg },
-  recipient: { fontWeight: '600' },
+  recipient: { fontFamily: fonts.semibold },
   feedback: { padding: spacing.md, borderRadius: 10, backgroundColor: colors.accent },
   error: { backgroundColor: colors.errorBackground },
   resendStatusPosition: {

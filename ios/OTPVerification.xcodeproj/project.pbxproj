@@ -1,3 +1,4 @@
+// !$*UTF8*$!
 {
 	archiveVersion = 1;
 	classes = {
@@ -5,53 +6,80 @@
 	objectVersion = 54;
 	objects = {
 
-		0C80B921A6F3F58F76C31292  = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 ; };
-		13B07FBF1A68108700A75B9A  = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A ; };
-		761780ED2CA45674006654EE  = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE ; };
-		81AB9BB82411601600AC10FF  = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF ; };
+/* Begin PBXBuildFile section */
+		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		514281C427323C771382571A /* libPods-OTPVerification.a in Frameworks */ = {isa = PBXBuildFile; fileRef = D4B7633ED15C40021E88FD0A /* libPods-OTPVerification.a */; };
+		56E087C25345ACB0CDA6D5FC /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 9DE066CE16BF774C406625CD /* OFL.txt */; };
+		6E2C5E611691F27EE1088899 /* Poppins-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9474E1483BDDB8494E9B79D8 /* Poppins-SemiBold.ttf */; };
+		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
+		7723883D2259D55FFC0DABA2 /* Poppins-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7387C840301964E037C1F294 /* Poppins-Regular.ttf */; };
+		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		D6DC8146BAC1E15D80365B16 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		F134BF7F5EBF9C7B942C620A /* Poppins-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9039DBA00424EF6E67C5F80B /* Poppins-Bold.ttf */; };
+/* End PBXBuildFile section */
 
-		13B07F961A680F5B00A75B9A  = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OTPVerification.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		13B07FB51A68108700A75B9A  = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = OTPVerification/Images.xcassets; sourceTree = "<group>"; };
-		13B07FB61A68108700A75B9A  = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = OTPVerification/Info.plist; sourceTree = "<group>"; };
-		13B07FB81A68108700A75B9A  = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = OTPVerification/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
-		3B4392A12AC88292D35C810B  = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-OTPVerification.debug.xcconfig"; path = "Target Support Files/Pods-OTPVerification/Pods-OTPVerification.debug.xcconfig"; sourceTree = "<group>"; };
-		5709B34CF0A7D63546082F79  = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-OTPVerification.release.xcconfig"; path = "Target Support Files/Pods-OTPVerification/Pods-OTPVerification.release.xcconfig"; sourceTree = "<group>"; };
-		5DCACB8F33CDC322A6C60F78  = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-OTPVerification.a"; sourceTree = BUILT_PRODUCTS_DIR; };
-		761780EC2CA45674006654EE  = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = OTPVerification/AppDelegate.swift; sourceTree = "<group>"; };
-		81AB9BB72411601600AC10FF  = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = OTPVerification/LaunchScreen.storyboard; sourceTree = "<group>"; };
-		ED297162215061F000B7C4FE  = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+/* Begin PBXFileReference section */
+		13B07F961A680F5B00A75B9A /* OTPVerification.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OTPVerification.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = OTPVerification/Images.xcassets; sourceTree = "<group>"; };
+		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = OTPVerification/Info.plist; sourceTree = "<group>"; };
+		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = OTPVerification/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		7387C840301964E037C1F294 /* Poppins-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = "Poppins-Regular.ttf"; path = "../assets/fonts/Poppins-Regular.ttf"; sourceTree = "<group>"; };
+		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = OTPVerification/AppDelegate.swift; sourceTree = "<group>"; };
+		7C9B9F9EA1535DD2922C6533 /* Pods-OTPVerification.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-OTPVerification.debug.xcconfig"; path = "Target Support Files/Pods-OTPVerification/Pods-OTPVerification.debug.xcconfig"; sourceTree = "<group>"; };
+		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = OTPVerification/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		9039DBA00424EF6E67C5F80B /* Poppins-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = "Poppins-Bold.ttf"; path = "../assets/fonts/Poppins-Bold.ttf"; sourceTree = "<group>"; };
+		9115FD96D2010C54D7CADD2D /* Pods-OTPVerification.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-OTPVerification.release.xcconfig"; path = "Target Support Files/Pods-OTPVerification/Pods-OTPVerification.release.xcconfig"; sourceTree = "<group>"; };
+		9474E1483BDDB8494E9B79D8 /* Poppins-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = "Poppins-SemiBold.ttf"; path = "../assets/fonts/Poppins-SemiBold.ttf"; sourceTree = "<group>"; };
+		9DE066CE16BF774C406625CD /* OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; name = OFL.txt; path = ../assets/fonts/OFL.txt; sourceTree = "<group>"; };
+		D4B7633ED15C40021E88FD0A /* libPods-OTPVerification.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-OTPVerification.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
 
-		13B07F8C1A680F5B00A75B9A  = {
+/* Begin PBXFrameworksBuildPhase section */
+		13B07F8C1A680F5B00A75B9A /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				0C80B921A6F3F58F76C31292 ,
+				514281C427323C771382571A /* libPods-OTPVerification.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+/* End PBXFrameworksBuildPhase section */
 
-		13B07FAE1A68108700A75B9A  = {
+/* Begin PBXGroup section */
+		13B07FAE1A68108700A75B9A /* OTPVerification */ = {
 			isa = PBXGroup;
 			children = (
-				13B07FB51A68108700A75B9A ,
-				761780EC2CA45674006654EE ,
-				13B07FB61A68108700A75B9A ,
-				81AB9BB72411601600AC10FF ,
-				13B07FB81A68108700A75B9A ,
+				13B07FB51A68108700A75B9A /* Images.xcassets */,
+				761780EC2CA45674006654EE /* AppDelegate.swift */,
+				13B07FB61A68108700A75B9A /* Info.plist */,
+				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
+				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
 			);
 			name = OTPVerification;
 			sourceTree = "<group>";
 		};
-		2D16E6871FA4F8E400B85C8A  = {
+		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				ED297162215061F000B7C4FE ,
-				5DCACB8F33CDC322A6C60F78 ,
+				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
+				D4B7633ED15C40021E88FD0A /* libPods-OTPVerification.a */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		832341AE1AAA6A7D00B99B32  = {
+		39E8C53602D51B3948AA1B28 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				7387C840301964E037C1F294 /* Poppins-Regular.ttf */,
+				9474E1483BDDB8494E9B79D8 /* Poppins-SemiBold.ttf */,
+				9039DBA00424EF6E67C5F80B /* Poppins-Bold.ttf */,
+				9DE066CE16BF774C406625CD /* OFL.txt */,
+			);
+			name = Fonts;
+			sourceTree = "<group>";
+		};
+		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
 			isa = PBXGroup;
 			children = (
 			);
@@ -61,46 +89,49 @@
 		83CBB9F61A601CBA00E9B192 = {
 			isa = PBXGroup;
 			children = (
-				13B07FAE1A68108700A75B9A ,
-				832341AE1AAA6A7D00B99B32 ,
-				83CBBA001A601CBA00E9B192 ,
-				2D16E6871FA4F8E400B85C8A ,
-				BBD78D7AC51CEA395F1C20DB ,
+				39E8C53602D51B3948AA1B28 /* Fonts */,
+				13B07FAE1A68108700A75B9A /* OTPVerification */,
+				832341AE1AAA6A7D00B99B32 /* Libraries */,
+				83CBBA001A601CBA00E9B192 /* Products */,
+				2D16E6871FA4F8E400B85C8A /* Frameworks */,
+				BBD78D7AC51CEA395F1C20DB /* Pods */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
 			tabWidth = 2;
 			usesTabs = 0;
 		};
-		83CBBA001A601CBA00E9B192  = {
+		83CBBA001A601CBA00E9B192 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				13B07F961A680F5B00A75B9A ,
+				13B07F961A680F5B00A75B9A /* OTPVerification.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		BBD78D7AC51CEA395F1C20DB  = {
+		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
 			isa = PBXGroup;
 			children = (
-				3B4392A12AC88292D35C810B ,
-				5709B34CF0A7D63546082F79 ,
+				7C9B9F9EA1535DD2922C6533 /* Pods-OTPVerification.debug.xcconfig */,
+				9115FD96D2010C54D7CADD2D /* Pods-OTPVerification.release.xcconfig */,
 			);
 			path = Pods;
 			sourceTree = "<group>";
 		};
+/* End PBXGroup section */
 
-		13B07F861A680F5B00A75B9A  = {
+/* Begin PBXNativeTarget section */
+		13B07F861A680F5B00A75B9A /* OTPVerification */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 13B07F931A680F5B00A75B9A ;
+			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "OTPVerification" */;
 			buildPhases = (
-				C38B50BA6285516D6DCD4F65 ,
-				13B07F871A680F5B00A75B9A ,
-				13B07F8C1A680F5B00A75B9A ,
-				13B07F8E1A680F5B00A75B9A ,
-				00DD1BFF1BD5951E006B06BC ,
-				00EEFC60759A1932668264C0 ,
-				E235C05ADACE081382539298 ,
+				957D89995117F5262CCB8448 /* [CP] Check Pods Manifest.lock */,
+				13B07F871A680F5B00A75B9A /* Sources */,
+				13B07F8C1A680F5B00A75B9A /* Frameworks */,
+				13B07F8E1A680F5B00A75B9A /* Resources */,
+				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
+				90CA5ECBB84DB400DAD1B757 /* [CP] Embed Pods Frameworks */,
+				801C469F02C315FA2068A0DC /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -108,11 +139,13 @@
 			);
 			name = OTPVerification;
 			productName = OTPVerification;
-			productReference = 13B07F961A680F5B00A75B9A ;
+			productReference = 13B07F961A680F5B00A75B9A /* OTPVerification.app */;
 			productType = "com.apple.product-type.application";
 		};
+/* End PBXNativeTarget section */
 
-		83CBB9F71A601CBA00E9B192  = {
+/* Begin PBXProject section */
+		83CBB9F71A601CBA00E9B192 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				LastUpgradeCheck = 1210;
@@ -122,7 +155,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 83CBB9FA1A601CBA00E9B192 ;
+			buildConfigurationList = 83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "OTPVerification" */;
 			compatibilityVersion = "Xcode 12.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -131,25 +164,34 @@
 				Base,
 			);
 			mainGroup = 83CBB9F61A601CBA00E9B192;
-			productRefGroup = 83CBBA001A601CBA00E9B192 ;
+			productRefGroup = 83CBBA001A601CBA00E9B192 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				13B07F861A680F5B00A75B9A ,
+				13B07F861A680F5B00A75B9A /* OTPVerification */,
 			);
 		};
+/* End PBXProject section */
 
-		13B07F8E1A680F5B00A75B9A  = {
+/* Begin PBXResourcesBuildPhase section */
+		13B07F8E1A680F5B00A75B9A /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				81AB9BB82411601600AC10FF ,
-				13B07FBF1A68108700A75B9A ,
+				7723883D2259D55FFC0DABA2 /* Poppins-Regular.ttf in Resources */,
+				6E2C5E611691F27EE1088899 /* Poppins-SemiBold.ttf in Resources */,
+				F134BF7F5EBF9C7B942C620A /* Poppins-Bold.ttf in Resources */,
+				56E087C25345ACB0CDA6D5FC /* OFL.txt in Resources */,
+				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
+				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				D6DC8146BAC1E15D80365B16 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+/* End PBXResourcesBuildPhase section */
 
-		00DD1BFF1BD5951E006B06BC  = {
+/* Begin PBXShellScriptBuildPhase section */
+		00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -165,7 +207,24 @@
 			shellPath = /bin/sh;
 			shellScript = "set -e\n\nWITH_ENVIRONMENT=\"$REACT_NATIVE_PATH/scripts/xcode/with-environment.sh\"\nREACT_NATIVE_XCODE=\"$REACT_NATIVE_PATH/scripts/react-native-xcode.sh\"\n\n/bin/sh -c \"\\\"$WITH_ENVIRONMENT\\\" \\\"$REACT_NATIVE_XCODE\\\"\"\n";
 		};
-		00EEFC60759A1932668264C0  = {
+		801C469F02C315FA2068A0DC /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-OTPVerification/Pods-OTPVerification-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-OTPVerification/Pods-OTPVerification-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-OTPVerification/Pods-OTPVerification-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		90CA5ECBB84DB400DAD1B757 /* [CP] Embed Pods Frameworks */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -182,7 +241,7 @@
 			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-OTPVerification/Pods-OTPVerification-frameworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
-		C38B50BA6285516D6DCD4F65  = {
+		957D89995117F5262CCB8448 /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -204,40 +263,28 @@
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
 		};
-		E235C05ADACE081382539298  = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-OTPVerification/Pods-OTPVerification-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-OTPVerification/Pods-OTPVerification-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-OTPVerification/Pods-OTPVerification-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
+/* End PBXShellScriptBuildPhase section */
 
-		13B07F871A680F5B00A75B9A  = {
+/* Begin PBXSourcesBuildPhase section */
+		13B07F871A680F5B00A75B9A /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				761780ED2CA45674006654EE ,
+				761780ED2CA45674006654EE /* AppDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+/* End PBXSourcesBuildPhase section */
 
-		13B07F941A680F5B00A75B9A  = {
+/* Begin XCBuildConfiguration section */
+		13B07F941A680F5B00A75B9A /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 3B4392A12AC88292D35C810B ;
+			baseConfigurationReference = 7C9B9F9EA1535DD2922C6533 /* Pods-OTPVerification.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 237C98UZSC;
 				ENABLE_BITCODE = NO;
 				INFOPLIST_FILE = OTPVerification/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
@@ -261,13 +308,14 @@
 			};
 			name = Debug;
 		};
-		13B07F951A680F5B00A75B9A  = {
+		13B07F951A680F5B00A75B9A /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 5709B34CF0A7D63546082F79 ;
+			baseConfigurationReference = 9115FD96D2010C54D7CADD2D /* Pods-OTPVerification.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 237C98UZSC;
 				INFOPLIST_FILE = OTPVerification/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -289,7 +337,7 @@
 			};
 			name = Release;
 		};
-		83CBBA201A601CBA00E9B192  = {
+		83CBBA201A601CBA00E9B192 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -350,6 +398,10 @@
 				);
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
+				);
 				OTHER_CPLUSPLUSFLAGS = (
 					"$(OTHER_CFLAGS)",
 					"-DFOLLY_NO_CONFIG",
@@ -357,12 +409,17 @@
 					"-DFOLLY_USE_LIBCPP=1",
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
 				);
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
+				USE_HERMES = true;
 			};
 			name = Debug;
 		};
-		83CBBA211A601CBA00E9B192  = {
+		83CBBA211A601CBA00E9B192 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -415,6 +472,10 @@
 					"\"$(inherited)\"",
 				);
 				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_CFLAGS = (
+					"$(inherited)",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
+				);
 				OTHER_CPLUSPLUSFLAGS = (
 					"$(OTHER_CFLAGS)",
 					"-DFOLLY_NO_CONFIG",
@@ -422,32 +483,38 @@
 					"-DFOLLY_USE_LIBCPP=1",
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
+					"-DRCT_REMOVE_LEGACY_ARCH=1",
 				);
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
+				USE_HERMES = true;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
+/* End XCBuildConfiguration section */
 
-		13B07F931A680F5B00A75B9A  = {
+/* Begin XCConfigurationList section */
+		13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "OTPVerification" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				13B07F941A680F5B00A75B9A ,
-				13B07F951A680F5B00A75B9A ,
+				13B07F941A680F5B00A75B9A /* Debug */,
+				13B07F951A680F5B00A75B9A /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		83CBB9FA1A601CBA00E9B192  = {
+		83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "OTPVerification" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				83CBBA201A601CBA00E9B192 ,
-				83CBBA211A601CBA00E9B192 ,
+				83CBBA201A601CBA00E9B192 /* Debug */,
+				83CBBA211A601CBA00E9B192 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-
+/* End XCConfigurationList section */
 	};
-	rootObject = 83CBB9F71A601CBA00E9B192 ;
+	rootObject = 83CBB9F71A601CBA00E9B192 /* Project object */;
 }

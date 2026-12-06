@@ -24,7 +24,7 @@ export function Button({
   const primary = variant === 'primary';
   const compactLoading = loading && !primary;
   const visibleLabel = loading ? (loadingLabel ?? label) : label;
-  const tone = primary ? 'inverse' : inactive ? 'muted' : 'primary';
+  const tone = primary ? 'inverse' : inactive ? 'disabled' : 'primary';
   return (
     <Pressable
       accessibilityRole="button"

@@ -1,9 +1,42 @@
 import { StyleSheet } from 'react-native';
 
+export const fonts = {
+  regular: 'Poppins-Regular',
+  semibold: 'Poppins-SemiBold',
+  bold: 'Poppins-Bold',
+} as const;
+
 export const typography = StyleSheet.create({
-  title: { fontSize: 32, lineHeight: 38, fontWeight: '700', letterSpacing: -0.8 },
-  body: { fontSize: 18, lineHeight: 25 },
-  label: { fontSize: 18, lineHeight: 24, fontWeight: '600' },
-  caption: { fontSize: 14, lineHeight: 20 },
-  digit: { fontSize: 27, fontWeight: '600', fontVariant: ['tabular-nums'] },
+  title: {
+    fontFamily: fonts.bold,
+    fontSize: 32,
+    lineHeight: 42,
+    letterSpacing: -0.8,
+    includeFontPadding: false,
+  },
+  body: {
+    fontFamily: fonts.regular,
+    fontSize: 18,
+    lineHeight: 27,
+    includeFontPadding: false,
+  },
+  label: {
+    fontFamily: fonts.semibold,
+    fontSize: 18,
+    lineHeight: 26,
+    includeFontPadding: false,
+  },
+  caption: {
+    fontFamily: fonts.regular,
+    fontSize: 14,
+    lineHeight: 21,
+    includeFontPadding: false,
+  },
+  digit: {
+    fontFamily: fonts.semibold,
+    fontSize: 27,
+    lineHeight: 36,
+    fontVariant: ['tabular-nums'],
+    includeFontPadding: false,
+  },
 });

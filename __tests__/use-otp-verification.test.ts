@@ -47,9 +47,10 @@ test('reports a rejected code and allows retry', async () => {
   expect(result.current.canVerify).toBe(false);
 });
 
-test('allows the first resend immediately and blocks duplicate requests during cooldown', async () => {
+test('allows the first resend immediately and blocks duplicates during the request and cooldown', async () => {
   const resend = jest.fn(demoOTPService.resend);
   const { result } = renderHook(() => useOTPVerification({ ...demoOTPService, resend }));
+  expect(result.current.secondsRemaining).toBe(0);
   expect(result.current.canResend).toBe(true);
   act(() => {
     result.current.resend();
