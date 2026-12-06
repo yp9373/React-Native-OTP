@@ -1,7 +1,5 @@
-# Dependencies
 node_modules/
 
-# Logs and test output
 *.log
 npm-debug.log*
 yarn-debug.log*
@@ -9,7 +7,6 @@ yarn-error.log*
 coverage/
 .nyc_output/
 
-# React Native / Metro / Watchman
 .watchmanconfig.local
 .watchman-cookie-*
 metro-cache/
@@ -19,7 +16,6 @@ metro-file-map-*
 .metro-health-check*
 .react-native/
 
-# Android / Gradle / Buck
 .buckd/
 buck-out/
 .gradle/
@@ -36,7 +32,6 @@ local.properties
 *.jks
 !debug.keystore
 
-# iOS / Xcode / CocoaPods
 Pods/
 DerivedData/
 xcuserdata/
@@ -51,17 +46,14 @@ xcuserdata/
 *.dSYM.zip
 ios/.xcode.env.local
 
-# Fastlane generated output
 fastlane/report.xml
 fastlane/Preview.html
 fastlane/screenshots/
 fastlane/test_output/
 
-# Ruby / Bundler
 .bundle/
 vendor/bundle/
 
-# Environment and local credentials
 .env
 .env.*
 !.env.example
@@ -70,7 +62,6 @@ vendor/bundle/
 *.p12
 *.mobileprovision
 
-# Editor and OS files
 .vscode/
 *.swp
 *.swo

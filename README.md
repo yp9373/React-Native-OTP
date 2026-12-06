@@ -23,22 +23,39 @@ An OTP verification app built with React Native CLI and TypeScript for Android a
 
 ## Prerequisites
 
-- Node.js matching the version requirements in `package.json`
-- npm
-- Android Studio, Android SDK, and a compatible JDK for Android
-- macOS, Xcode, Ruby, Bundler, and CocoaPods for iOS
+The fresh-clone verification used the following toolchain:
 
-The Android project uses SDK 36 and supports Android API 24 and above.
+| Tool | Verified version or configuration |
+| --- | --- |
+| Node.js | 20.20.2 |
+| npm | 10.8.2 |
+| Android JDK | 21 |
+| Android SDK / Build Tools | API 36 / 36.0.0 |
+| Android NDK | 27.1.12297006 |
+| Ruby | 3.3.0 |
+| Bundler | 2.5.4 |
+| CocoaPods | 1.15.2, resolved through Bundler |
+| Xcode | 16.2, with an installed iOS simulator runtime |
+
+Use a Node.js version matching `engines.node` in `package.json`. iOS development requires macOS and an Xcode version compatible with the selected simulator or physical device.
+
+Use Ruby 3.3 and Bundler 2.5 for the verified iOS setup. Installation with macOS system Ruby 2.6 failed dependency resolution during verification. Confirm `ruby --version` and `bundle --version` select your intended installations before running the iOS setup commands.
+
+For Android, install Android Studio and the SDK components listed above. Set `JAVA_HOME` to your JDK installation and `ANDROID_HOME` to your Android SDK directory. Add the SDK's `platform-tools` and `emulator` directories to your shell's `PATH`. On macOS, the SDK is commonly located at `~/Library/Android/sdk`.
+
+The Android app supports API 24 and above. The iOS deployment target is 15.1.
 
 ## Installation
 
-From the project directory, install dependencies:
+Clone the public repository and install the locked JavaScript dependencies:
 
 ```bash
-npm install
+git clone https://github.com/yp9373/React-Native-OTP.git
+cd React-Native-OTP
+npm ci
 ```
 
-For iOS, also install Ruby dependencies and CocoaPods:
+For iOS, use the Ruby and Bundler versions above, then install Ruby dependencies and native pods:
 
 ```bash
 bundle install
@@ -46,6 +63,8 @@ cd ios
 bundle exec pod install
 cd ..
 ```
+
+`Gemfile.lock` pins the tested Ruby dependencies, including CocoaPods 1.15.2 and xcodeproj 1.25.1. Run `bundle install` to install those locked versions and use `bundle exec pod install` so CocoaPods runs through Bundler. Keep `Gemfile.lock` in version control alongside `Gemfile`.
 
 ## Run the App
 
@@ -59,15 +78,27 @@ In another terminal, run the app on an emulator, simulator, or connected device.
 
 ### Android
 
+Start an Android emulator from Android Studio's Device Manager, or connect a device with USB debugging enabled. Confirm it appears with status `device`:
+
 ```bash
+adb devices
 npm run android
 ```
 
+If the emulator cannot start, check its error output and available disk space before retrying installation.
+
 ### iOS
 
+List available simulators and run on an installed model, for example:
+
 ```bash
-npm run ios
+xcrun simctl list devices available
+npm run ios -- --simulator "iPhone 15"
 ```
+
+Replace `iPhone 15` with an available simulator name. To use a physical iPhone, configure signing in `ios/OTPVerification.xcworkspace` and ensure Xcode supports the device's iOS version.
+
+If port 8081 is already in use, start Metro with `npm start -- --port 8082` and pass `--port 8082` to the Android or iOS run command.
 
 ## Demo Verification
 
@@ -79,7 +110,7 @@ Use the following OTP to test successful verification:
 
 Other four-digit codes display an invalid-code message.
 
-Verification and resend requests simulate a two-second delay. Resending becomes available after 60 seconds.
+Verification and resend requests simulate a two-second delay. Resend is available when the screen opens. After a successful resend, its button displays a 60-second countdown and stays disabled until the countdown finishes. A failed resend can be retried without waiting for a cooldown.
 
 This app uses a local demo service. It does not send real email or SMS messages.
 
@@ -124,7 +155,7 @@ Check TypeScript types:
 npm run typecheck
 ```
 
-Run ESLint:
+Run ESLint using the project’s `.eslintrc.cjs` configuration:
 
 ```bash
 npm run lint
